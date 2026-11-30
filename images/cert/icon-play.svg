@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask group">
+<mask id="mask0_0_11" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="22" height="22">
+<g id="Group">
+<g id="Group_2">
+<path id="Vector" d="M11 21C16.523 21 21 16.523 21 11C21 5.477 16.523 1 11 1C5.477 1 1 5.477 1 11C1 16.523 5.477 21 11 21Z" fill="white" stroke-width="2" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_2" d="M9 10.9992V7.53516L12 9.26716L15 10.9992L12 12.7312L9 14.4632V10.9992Z" fill="black" stroke-width="2" stroke-linejoin="round" stroke="black"/>
+</g>
+</g>
+</mask>
+<g mask="url(#mask0_0_11)">
+<path id="Vector_3" d="M-1 11C-1 4.37258 4.37258 -1 11 -1C17.6274 -1 23 4.37258 23 11C23 17.6274 17.6274 23 11 23C4.37258 23 -1 17.6274 -1 11Z" fill="url(#paint0_linear_0_11)"/>
+</g>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_11" x1="10.0526" y1="23" x2="-4.19326" y2="6.12986" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF4A07"/>
+<stop offset="1" stop-color="#FFAE91"/>
+</linearGradient>
+</defs>
+</svg>
