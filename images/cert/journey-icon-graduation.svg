@@ -1,5 +1,11 @@
 <svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="flowbite:graduation-cap-outline">
-<path id="Vector" d="M5.625 44.2857V22.8571L30 10L54.375 22.8571L46.25 27.1429L30 35.7143L13.75 27.1429L5.625 22.8571M13.75 27.1429V44.92C13.75 45.9143 19.1667 50 30 50C40.8333 50 46.25 46.0743 46.25 44.92V27.1429" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector" d="M5.625 44.2857V22.8571L30 10L54.375 22.8571L46.25 27.1429L30 35.7143L13.75 27.1429L5.625 22.8571M13.75 27.1429V44.92C13.75 45.9143 19.1667 50 30 50C40.8333 50 46.25 46.0743 46.25 44.92V27.1429" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_6)"/>
 </g>
+<defs>
+<linearGradient id="paint0_linear_0_6" x1="11" y1="17.091" x2="49" y2="47.8848" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF4A07"/>
+<stop offset="1" stop-color="#740FB2"/>
+</linearGradient>
+</defs>
 </svg>

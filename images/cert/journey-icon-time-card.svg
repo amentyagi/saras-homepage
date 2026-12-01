@@ -4,12 +4,26 @@
 <rect fill="white" width="43" height="53"/>
 <path d="M34.25 3H8C5.23858 3 3 5.23858 3 8V44.25C3 47.0114 5.23858 49.25 8 49.25H34.25C37.0114 49.25 39.25 47.0114 39.25 44.25V8C39.25 5.23858 37.0114 3 34.25 3Z"/>
 </mask>
-<path id="Vector" d="M8 3H34.25C37.0114 3 39.25 5.23858 39.25 8V44.25C39.25 47.0114 37.0114 49.25 34.25 49.25H8C5.23858 49.25 3 47.0114 3 44.25V8C3 5.23858 5.23858 3 8 3Z" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="white" mask="url(#stroke0_0_12)"/>
+<path id="Vector" d="M8 3H34.25C37.0114 3 39.25 5.23858 39.25 8V44.25C39.25 47.0114 37.0114 49.25 34.25 49.25H8C5.23858 49.25 3 47.0114 3 44.25V8C3 5.23858 5.23858 3 8 3Z" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint0_linear_0_12)" mask="url(#stroke0_0_12)"/>
 <mask id="stroke1_0_12" maskUnits="userSpaceOnUse" x="11.25" y="6.25" width="20" height="20" fill="black">
 <rect fill="white" x="11.25" y="6.25" width="20" height="20"/>
 <path d="M21.125 23C24.922 23 28 19.922 28 16.125C28 12.328 24.922 9.25 21.125 9.25C17.328 9.25 14.25 12.328 14.25 16.125C14.25 19.922 17.328 23 21.125 23Z"/>
 </mask>
-<path id="Vector_2" d="M28 16.125C28 19.922 24.922 23 21.125 23C17.328 23 14.25 19.922 14.25 16.125C14.25 12.328 17.328 9.25 21.125 9.25C24.922 9.25 28 12.328 28 16.125Z" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="white" mask="url(#stroke1_0_12)"/>
-<path id="Vector_3" d="M21.125 13V16.75L23.625 18.625M11.125 29.25H31.125M11.125 36.125H31.125M11.125 43H23.625" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_2" d="M28 16.125C28 19.922 24.922 23 21.125 23C17.328 23 14.25 19.922 14.25 16.125C14.25 12.328 17.328 9.25 21.125 9.25C24.922 9.25 28 12.328 28 16.125Z" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint1_linear_0_12)" mask="url(#stroke1_0_12)"/>
+<path id="Vector_3" d="M21.125 13V16.75L23.625 18.625M11.125 29.25H31.125M11.125 36.125H31.125M11.125 43H23.625" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke="url(#paint2_linear_0_12)"/>
 </g>
+<defs>
+<linearGradient id="paint0_linear_0_12" x1="21.125" y1="3" x2="21.125" y2="49.25" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF4A07"/>
+<stop offset="1" stop-color="#740FB2"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_12" x1="21.125" y1="9.25" x2="21.125" y2="23" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF4A07"/>
+<stop offset="1" stop-color="#740FB2"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_12" x1="21.125" y1="13" x2="21.125" y2="43" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF4A07"/>
+<stop offset="1" stop-color="#740FB2"/>
+</linearGradient>
+</defs>
 </svg>
