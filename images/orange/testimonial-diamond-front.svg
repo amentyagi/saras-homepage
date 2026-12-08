@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="305.342" height="304.029" viewBox="0 0 305.342 304.029" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Union" d="M305.342 304.029H0V0H305.342V304.029ZM1.28516 152.014L152.67 303.185L304.056 152.014L152.671 0.84375L1.28516 152.014Z" fill="url(#paint0_radial_0_26)"/>
+<defs>
+<radialGradient id="paint0_radial_0_26" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(61.6136 21.1131) scale(127.044 126.498)">
+<stop stop-color="#FFC7B0"/>
+<stop offset="1" stop-color="#FF4900"/>
+</radialGradient>
+</defs>
+</svg>
