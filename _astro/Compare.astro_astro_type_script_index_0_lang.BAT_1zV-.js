@@ -1,0 +1,1 @@
+import{d as e,i as t,l as n}from"./state.C91SRr6U.js";var r=()=>{let{m:t,max:r}=n();for(let[n,i]of Object.entries({m:t,max:r}))document.querySelectorAll(`#compare [data-us="${n}"]`).forEach(t=>t.textContent=e(i))};t(r),r();
