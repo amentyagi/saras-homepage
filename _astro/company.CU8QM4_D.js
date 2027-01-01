@@ -1,0 +1,1 @@
+var e=`hello@sarasai.org`;export{e as t};
